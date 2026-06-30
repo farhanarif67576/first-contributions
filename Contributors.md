@@ -13,6 +13,7 @@ ManoGowda
 - [Tanvi Dominic] (https://github.com/tanvidominic)
 - [Karthik Rathinavel] (https://github.com/karthikrathinavel)
 - [PNUjinsu](https://github.com/201924611)
+- [Farhan Arif](https://github.com/farhanarif67576)
 - [Dembo Jatta](https://github.com/Demzi1)
 - [Erdemguvenc](https://github.com/Erdemguvenc)
 - [Manya Parikh](https://github.com/Manya2302)
